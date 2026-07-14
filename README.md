@@ -48,7 +48,7 @@ Cette politique peut être mise à jour à l'occasion (nouvelle fonctionnalité,
 
 9. Contact
 
-Pour toute question relative à cette politique : mmoukah@gmail.com
+Pour toute question relative à cette politique : midfr.com@gmail.com
 
 
 🇬🇧 Privacy Policy — My Functions
@@ -101,7 +101,7 @@ This policy may be updated occasionally (new feature, legal requirement). Any ma
 
 9. Contact
 
-For any question regarding this policy: mmoukah@gmail.com
+For any question regarding this policy: midfr.com@gmail.com
 
 10. Governing law
 
